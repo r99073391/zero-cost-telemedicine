@@ -7,7 +7,9 @@ A web-based registration system for Telemedicine services at Kamphaeng Phet Hosp
 
 This project was developed to improve and streamline the registration process for Telemedicine services at Kamphaeng Phet Hospital.
 
-The project was based on a workflow provided by a Senior Professional Nurse. My responsibility was to understand the existing process, reverse-engineer the legacy Google Apps Script developed by another developer without documentation, and modernize the system.
+To understand the actual requirements, I personally observed the nursing staff's workflow on-site at **7:00 AM**. After understanding the operational process, I reverse-engineered the legacy Google Apps Script developed by another developer without documentation and modernized the system.
+
+**From on-site workflow observation to a completed web application in just 30 minutes.**
 
 The updated system maintains the familiar workflow for both nurses and patients, allowing them to continue using existing processes without having to learn a completely new system.
 
