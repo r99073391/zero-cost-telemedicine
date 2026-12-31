@@ -9,7 +9,7 @@ Before development, I personally observed the nursing staff's workflow on-site a
 
 The result was a more accessible registration process for patients without disrupting the nurses' existing workflow or requiring additional training.
 
-**From on-site workflow observation to a completed web application in just 30 minutes.**
+From requirements gathering with a **Senior Professional Nurse** to delivering a completed web application in just **1 month**.
 
 The entire project was developed using **free services, with a total budget of 0 THB**.
 
