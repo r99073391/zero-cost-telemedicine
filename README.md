@@ -21,10 +21,13 @@ A web-based registration system developed to support Telemedicine services at Ka
 
 ## Screenshots
 
+
 <p align="center">
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1789533029/1747791924700_124000_g4_vc7jbg.jpg" width="40%" height="600" alt="Registration Page" />
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868564/1747791923805_124000_g2_utfiq5.jpg" width="40%" height="600" alt="Registration Form" />
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868599/1747791923014_124000_g0_kabidp.jpg" width="40%" height="600" alt="Registration Management" />
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1789533029/1747791924700_124000_g4_vc7jbg.jpg" width="45%" height="600" />
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868564/1747791923805_124000_g2_utfiq5.jpg" width="45%" height="600" />
+  <br />
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868599/1747791923014_124000_g0_kabidp.jpg" width="45%" height="600" />
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1798682438/1747791923441_124000_g1_w9jxpt.jpg" width="45%" height="600" />
 </p>
 
 ## Key Features
