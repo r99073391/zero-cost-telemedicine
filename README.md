@@ -1,34 +1,38 @@
 
 # Telemedicine Registration System
 
-A web-based registration system for Telemedicine services at Kamphaeng Phet Hospital, developed based on the requirements of a [Senior Professional Nurse](https://www.kppmu.go.th/personnel?dpm=7&page=2) and [adopted for actual use by the Mayor of Kamphaeng Phet Municipality](https://www.kppmu.go.th/news-detail?hd=1&id=124000).
+For years, patients seeking Telemedicine services at Kamphaeng Phet Hospital had to register exclusively by phone. This process relied on nursing staff to receive calls and manage patient registrations, making it difficult to keep track of every patient's request.
 
-## Project Overview
+To address this long-standing challenge, I developed a web-based registration system that allows patients to register independently, 24 hours a day, without having to wait for nursing staff to receive their calls.
 
-This project was developed to improve and streamline the registration process for Telemedicine services at Kamphaeng Phet Hospital.
+Before development, I personally observed the nursing staff's workflow on-site at **7:00 AM** to understand their actual operational needs. I then reverse-engineered the existing Google Apps Script, originally developed by another developer without documentation, and modernized the system while preserving the familiar workflow for nursing staff.
 
-To understand the actual requirements, I personally observed the nursing staff's workflow on-site at **7:00 AM**. After understanding the operational process, I reverse-engineered the legacy Google Apps Script developed by another developer without documentation and modernized the system.
+The result was a more accessible registration process for patients without disrupting the nurses' existing workflow or requiring additional training.
 
 **From on-site workflow observation to a completed web application in just 30 minutes.**
 
-The updated system maintains the familiar workflow for both nurses and patients, allowing them to continue using existing processes without having to learn a completely new system.
+The entire project was developed using **free services, with a total budget of 0 THB**.
 
-The entire project was developed using **free services with a total budget of 0 THB**.
+---
 
-## Key Features
+A web-based registration system developed to support Telemedicine services at Kamphaeng Phet Hospital, serving a community of 40K+ residents.
 
-- **24/7 Patient Registration:** Patients can register for Telemedicine services anytime.
-- **24/7 LINE Notifications:** Automated registration notifications are delivered to nursing staff through LINE.
-- **Familiar Workflow:** Maintains the existing workflow for nurses and patients, requiring no additional learning.
-- **Zero-Cost Development:** Developed entirely using free services.
+**Official Service Reference:** [Kamphaeng Phet Municipality – Telemedicine Services](https://www.kppmu.go.th/news-detail?hd=1&id=124000)
 
 ## Screenshots
 
-<p align="left">
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1789533029/1747791924700_124000_g4_vc7jbg.jpg" width="32%" alt="Registration Page" />
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868564/1747791923805_124000_g2_utfiq5.jpg" width="32%" alt="Registration Form" />
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868599/1747791923014_124000_g0_kabidp.jpg" width="32%" alt="Registration Management" />
+<p align="center">
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1789533029/1747791924700_124000_g4_vc7jbg.jpg" width="40%" height="600" alt="Registration Page" />
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868564/1747791923805_124000_g2_utfiq5.jpg" width="40%" height="600" alt="Registration Form" />
+  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1796868599/1747791923014_124000_g0_kabidp.jpg" width="40%" height="600" alt="Registration Management" />
 </p>
+
+## Key Features
+
+- **24/7 Patient Registration:** Patients can register for Telemedicine services anytime without waiting for staff to answer phone calls.
+- **24/7 LINE Notifications:** Automated registration notifications are delivered to nursing staff through LINE.
+- **Familiar Workflow:** Preserves the existing workflow for nursing staff, requiring no additional training.
+- **Zero-Cost Development:** Built entirely using free services, with a total development budget of 0 THB.
 
 ## System Architecture
 
@@ -47,8 +51,3 @@ flowchart TD
 - **Backend:** Google Apps Script
 - **Data Storage:** Google Sheets
 - **Messaging:** LINE Messaging API
-
-## Performance
-
-- **Google PageSpeed Insights:** 100 Performance Score.
-- **Google Search:** Ranked #1.
